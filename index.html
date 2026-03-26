@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Handshake — UX Case Study</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+ <link rel ="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-close" onclick="closeLightbox()">✕</div>
+  <img id="lightbox-img" src="" alt="" />
+</div>
+
+<nav>
+  <span class="nav-brand">The Handshake</span>
+  <ul class="nav-links">
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#paper-proto">Wireframes</a></li>
+    <li><a href="#digital-proto">Digital v1</a></li>
+    <li><a href="#final-proto">Final Design</a></li>
+    <li><a href="#evaluation">Evaluation</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="container-wide">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">UX Case Study</span>
+        <h1>The <em>Handshake</em> — a peer-to-peer skill sharing app</h1>
+        <p class="hero-desc">A full end-to-end UX design project: from competitive research and user personas through paper wireframes and Figma prototyping to a high-fidelity final design — validated with 20 real users.</p>
+        <div class="hero-meta">
+          <div class="hero-meta-item"><span class="hero-meta-label">Role</span><span class="hero-meta-value">UX Designer</span></div>
+          <div class="hero-meta-item"><span class="hero-meta-label">Platform</span><span class="hero-meta-value">Mobile (iOS)</span></div>
+          <div class="hero-meta-item"><span class="hero-meta-label">Tools</span><span class="hero-meta-value">Figma · Canva</span></div>
+          <div class="hero-meta-item"><span class="hero-meta-label">Tested with</span><span class="hero-meta-value">20 users</span></div>
+        </div>
+        <div>
+          <a href="https://www.figma.com/proto/j5yPi9dTSIIG2eO1L10uXd/The-Handshake?node-id=13-5&p=f&t=Z50r4rnEuSOJwZJt-1&scaling=scale-down&content-scaling=fixed&page-id=2%3A110&starting-point-node-id=13%3A5" target="_blank" class="btn">View Figma Prototype →</a>
+          <a href="#overview" class="btn btn-outline">Read Case Study</a>
+        </div>
+      </div>
+      <div class="hero-img-wrap">
+        <div class="hero-phone">
+          <img src="Final login screen.png" alt="The Handshake – Login Screen" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OVERVIEW -->
+<section id="overview">
+  <div class="container reveal">
+    <p class="section-eyebrow">Project Overview</p>
+    <div class="overview-grid">
+      <div>
+        <h2>The problem I set out to <em>solve</em></h2>
+        <p>LinkedIn is too formal and performance-driven. Udemy and Coursera are one-directional and locked behind paywalls — out of reach for many young adults seeking casual, affordable learning.</p>
+        <p>The Handshake bridges that gap: a peer-to-peer skill-sharing and networking app for young adults aged 17–30, where skills are exchanged freely in a relaxed, community-driven environment.</p>
+        <div class="stat-row">
+          <div class="stat-card"><div class="stat-number">20</div><div class="stat-label">User testers</div></div>
+          <div class="stat-card"><div class="stat-number">8</div><div class="stat-label">Final screens</div></div>
+          <div class="stat-card"><div class="stat-number">3</div><div class="stat-label">Design iterations</div></div>
+        </div>
+      </div>
+      <div>
+        <h3>My Role</h3>
+        <p>Sole UX designer — research, ideation, wireframing, prototyping, and evaluation across the full lifecycle.</p>
+        <p class="section-eyebrow" style="margin-top:1.2rem;">Tools &amp; Methods</p>
+        <div class="tools-list">
+          <span class="tag">Figma</span><span class="tag">Canva</span><span class="tag">Lucidchart</span>
+          <span class="tag">UEQ Survey</span><span class="tag">Desirability Toolkit</span>
+          <span class="tag">Nielsen's Heuristics</span><span class="tag">JJG Framework</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" style="background:var(--cream);">
+  <div class="container reveal">
+    <p class="section-eyebrow">Design Process</p>
+    <h2>A structured, <em>iterative</em> lifecycle</h2>
+    <div class="process-steps">
+      <div class="process-step"><div class="step-num">01</div><div class="step-title">Idea Generation</div><div class="step-desc">Identified the gap between formal networking and costly skill-sharing through personal experience.</div></div>
+      <div class="process-step"><div class="step-num">02</div><div class="step-title">Competitor Analysis</div><div class="step-desc">Audited LinkedIn, Udemy, and Coursera to map strengths and weaknesses.</div></div>
+      <div class="process-step"><div class="step-num">03</div><div class="step-title">User Personas</div><div class="step-desc">Created two evidence-based personas: a university student and a recent graduate.</div></div>
+      <div class="process-step"><div class="step-num">04</div><div class="step-title">Requirements</div><div class="step-desc">Defined functional and non-functional requirements against Nielsen's heuristics.</div></div>
+      <div class="process-step"><div class="step-num">05</div><div class="step-title">Use Case &amp; Flow</div><div class="step-desc">Built a use case diagram and app flowchart before any visual design.</div></div>
+      <div class="process-step"><div class="step-num">06</div><div class="step-title">Paper Prototype</div><div class="step-desc">7 hand-sketched screens tested with users before moving to Figma.</div></div>
+      <div class="process-step"><div class="step-num">07</div><div class="step-title">Digital Prototype</div><div class="step-desc">First Figma iteration. Colour, language, and layout refined from feedback.</div></div>
+      <div class="process-step"><div class="step-num">08</div><div class="step-title">Final Design</div><div class="step-desc">8 polished screens evaluated with 20 real users.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research">
+  <div class="container reveal">
+    <p class="section-eyebrow">Research &amp; Analysis</p>
+    <h2>What the competition <em>got right</em> — and wrong</h2>
+    <div class="research-grid">
+      <div class="research-card"><div class="rc-logo">Li</div><h3>LinkedIn</h3><p class="rc-strength"><span>Strength:</span> Polished UI, clear visual hierarchy, accessible key actions</p><p class="rc-strength"><span>Gap:</span> Performance-driven tone, formal and intimidating for young users</p></div>
+      <div class="research-card"><div class="rc-logo">Co</div><h3>Coursera</h3><p class="rc-strength"><span>Strength:</span> Great content organisation, progress tracking</p><p class="rc-strength"><span>Gap:</span> Paid content only, content-heavy UI, one-directional learning</p></div>
+      <div class="research-card"><div class="rc-logo">Ud</div><h3>Udemy</h3><p class="rc-strength"><span>Strength:</span> Strong browse experience, thumbnail layouts</p><p class="rc-strength"><span>Gap:</span> No user interaction, costly, academic feel</p></div>
+    </div>
+    <div class="divider"></div>
+    <h3>How this shaped The Handshake</h3>
+    <p>Soft warm colours and rounded elements to signal approachability. Free peer-to-peer learning — no paywalls. Direct messaging between users. Simple, familiar navigation to reduce cognitive load. Inspired visually by Duolingo and Canva — playful, relaxed, vibrant.</p>
+  </div>
+</section>
+
+<!-- PERSONAS -->
+<section id="personas" style="background:var(--cream);">
+  <div class="container reveal">
+    <p class="section-eyebrow">User Personas</p>
+    <h2>Designing for <em>real people</em></h2>
+    <div class="persona-grid">
+      <div class="persona-card">
+        <div class="persona-header"><div class="persona-avatar">A</div><div><div class="persona-name">Alex, 20</div><div class="persona-role">University Student</div></div></div>
+        <div class="persona-section-title">Goals</div>
+        <ul class="persona-list"><li>Build skills for coursework and CV</li><li>Network in a low-pressure environment</li><li>Learn technical skills for free</li></ul>
+        <div class="persona-section-title">Pain Points</div>
+        <ul class="persona-list"><li>LinkedIn feels too formal and corporate</li><li>Udemy is expensive and one-way</li><li>No space for casual peer learning</li></ul>
+      </div>
+      <div class="persona-card">
+        <div class="persona-header"><div class="persona-avatar">J</div><div><div class="persona-name">Jordan, 24</div><div class="persona-role">Recent Graduate</div></div></div>
+        <div class="persona-section-title">Goals</div>
+        <ul class="persona-list"><li>Build professional skills and employability</li><li>Expand network outside job platforms</li><li>Share expertise while learning from others</li></ul>
+        <div class="persona-section-title">Pain Points</div>
+        <ul class="persona-list"><li>LinkedIn connections feel transactional</li><li>No affordable platform for skill exchange</li><li>Hard to find peers with complementary skills</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REQUIREMENTS -->
+<section id="requirements">
+  <div class="container reveal">
+    <p class="section-eyebrow">Requirements Engineering</p>
+    <h2>Defining <em>what</em> the app must do</h2>
+    <div class="req-grid">
+      <div class="req-card">
+        <div class="req-title">Functional Requirements</div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Create and manage a user account</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Build a profile with skills listed</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Discover people and their skills</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Send and accept connection requests</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Message connections directly</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Post and manage skills to teach</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Receive activity notifications</div></div>
+      </div>
+      <div class="req-card">
+        <div class="req-title">Non-Functional (Nielsen's Heuristics)</div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Visibility of system status at all times</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Match between system and real world</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">User control and freedom — easy exits</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Consistency and standards across screens</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Recognition over recall — visible actions</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Aesthetic and minimalist — no excess</div></div>
+        <div class="req-item"><div class="req-check">✓</div><div class="req-text">Scalability and reliability across devices</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAPER PROTOTYPE -->
+<section id="paper-proto" style="background:var(--cream);">
+  <div class="container-wide reveal">
+    <p class="section-eyebrow">Phase 1 — Lo-Fi Prototyping</p>
+    <h2>Paper <em>wireframes</em></h2>
+    <p>Before touching Figma, all 7 screens were sketched on paper to establish navigation structure and user flows. Testing at this stage surfaced structural issues early — before any visual work began. Click any sketch to view full size.</p>
+    <div class="paper-grid">
+      <div class="proto-item"><img src="Paper prototype_1.JPG" alt="Paper prototype splash screen" onclick="openLightbox(this)" /><span class="proto-label">Splash</span></div>
+      <div class="proto-item"><img src="Paper prototype_2.JPG" alt="Paper prototype login form" onclick="openLightbox(this)" /><span class="proto-label">Login</span></div>
+      <div class="proto-item"><img src="Paper prototype_3.JPG" alt="Paper prototype discover" onclick="openLightbox(this)" /><span class="proto-label">Discover</span></div>
+      <div class="proto-item"><img src="Paper prototype_4.JPG" alt="Paper prototype home screen" onclick="openLightbox(this)" /><span class="proto-label">Home</span></div>
+      <div class="proto-item"><img src="Paper prototype_5.JPG" alt="Paper prototype create post" onclick="openLightbox(this)" /><span class="proto-label">Create Post</span></div>
+      <div class="proto-item"><img src="Paper prototype_6.JPG" alt="Paper prototype profile" onclick="openLightbox(this)" /><span class="proto-label">Profile</span></div>
+      <div class="proto-item"><img src="Paper prototype_7.JPG" alt="Paper prototype messages" onclick="openLightbox(this)" /><span class="proto-label">Messages</span></div>
+    </div>
+    <div class="feedback-box">
+      <p><strong>User feedback revealed:</strong> Search icon belonged in a top bar, not navigation. A notifications screen was missing. Progress bars should move to Profile. Badges on profile added no UX value. Onboarding needed simplifying — reduce steps for new users.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DIGITAL PROTOTYPE -->
+<section id="digital-proto">
+  <div class="container-wide reveal">
+    <p class="section-eyebrow">Phase 2 — First Digital Prototype</p>
+    <h2>First <em>Figma</em> iteration</h2>
+    <p>Paper layouts were translated into Figma, applying the colour palette for the first time. A vision board in Canva set the visual tone before starting: coral and peach primaries, brown for type, blue accents. Click to view full size.</p>
+    <div class="digital-grid">
+      <div class="screen-item"><img src="Digital login screen prototype.png" alt="Digital prototype login" onclick="openLightbox(this)" /><span class="screen-label">Login Screen</span><span class="screen-sub">v1 Figma</span></div>
+      <div class="screen-item"><img src="Digital create account screen protoype.png" alt="Digital prototype create account" onclick="openLightbox(this)" /><span class="screen-label">Create Account</span><span class="screen-sub">v1 Figma</span></div>
+      <div class="screen-item"><img src="Digital home screen prototype.png" alt="Digital prototype home" onclick="openLightbox(this)" /><span class="screen-label">Home Screen</span><span class="screen-sub">v1 Figma</span></div>
+      <div class="screen-item"><img src="Digital discover protoype.png" alt="Digital prototype discover" onclick="openLightbox(this)" /><span class="screen-label">Discover Screen</span><span class="screen-sub">v1 Figma</span></div>
+    </div>
+    <div class="feedback-box">
+      <p><strong>User feedback:</strong> Blue felt off — tone it down for a cohesive look. Profile labels "Want to learn / Will teach" were too rigid; replace with richer user details: skills, location, connections, occupation. Solid colour cards needed softening with gradients.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL PROTOTYPE -->
+<section id="final-proto">
+  <div class="container-wide reveal">
+    <p class="section-eyebrow" style="color:var(--peach);">Phase 3 — High-Fidelity Final Design</p>
+    <h2 style="color:white;">The <em style="color:var(--peach);">final</em> 8 screens</h2>
+    <p style="color:rgba(253,232,220,0.75);">The polished prototype incorporating all feedback. Coral/peach gradients, brown typography, cream navigation bar, playful rounded elements — warm, approachable, and deliberately distinct from formal networking apps. Click any screen to view full size.</p>
+    <div class="final-grid">
+      <div class="final-item"><img src="Final login screen.png" alt="Final login screen" onclick="openLightbox(this)" /><span class="final-label">Login Screen</span><span class="final-desc">Splash + login combined</span></div>
+      <div class="final-item"><img src="Final create lesson screen.png" alt="Final create account" onclick="openLightbox(this)" /><span class="final-label">Create Account</span><span class="final-desc">New user onboarding</span></div>
+      <div class="final-item"><img src="final home screen.png" alt="Final home screen" onclick="openLightbox(this)" /><span class="final-label">Home Screen</span><span class="final-desc">Central hub of the app</span></div>
+      <div class="final-item"><img src="Final discover screen .png" alt="Final discover screen" onclick="openLightbox(this)" /><span class="final-label">Discover</span><span class="final-desc">Swipeable profile cards</span></div>
+      <div class="final-item"><img src="final notifications screen.png" alt="Final notifications" onclick="openLightbox(this)" /><span class="final-label">Notifications</span><span class="final-desc">Activity &amp; alerts feed</span></div>
+      <div class="final-item"><img src="final message screen.png" alt="Final messages" onclick="openLightbox(this)" /><span class="final-label">Messages</span><span class="final-desc">Direct connections chat</span></div>
+      <div class="final-item"><img src="Final profile screen.png" alt="Final profile screen" onclick="openLightbox(this)" /><span class="final-label">Profile Screen</span><span class="final-desc">User info &amp; my lessons</span></div>
+      <div class="final-item"><img src="Final create lesson screen.png" alt="Final create lesson" onclick="openLightbox(this)" /><span class="final-label">Create Lesson</span><span class="final-desc">Post a skill to teach</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DESIGN DECISIONS -->
+<section id="design" style="background:var(--cream);">
+  <div class="container reveal">
+    <p class="section-eyebrow">Design Decisions</p>
+    <h2>How the design <em>evolved</em></h2>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-dot">1</div><div class="tl-content"><h3>Visual Inspiration</h3><p>Inspired by Duolingo and Canva — platforms known for playful, relaxed interfaces. Soft warm colours and rounded UI elements directly contrast the formal corporate feel of LinkedIn.</p></div></div>
+      <div class="tl-item"><div class="tl-dot">2</div><div class="tl-content"><h3>Colour &amp; Typography</h3><p>Coral and peach as a gradient primary palette. Brown for all typography and iconography. Cream navigation bar. Grey for instructional subtext. Research confirms rounded corners are associated with approachability and friendliness.</p></div></div>
+      <div class="tl-item"><div class="tl-dot active">3</div><div class="tl-content"><h3>Navigation &amp; Layout</h3><p>Familiar patterns from LinkedIn and Udemy adopted to reduce the learning curve. Bottom navigation with 4 icons. Consistent Handshake logo top-left and message icon top-right on every screen. Content cards use peach/coral gradients rather than solid fills.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EVALUATION -->
+<section id="evaluation">
+  <div class="container reveal">
+    <p class="section-eyebrow">User Evaluation</p>
+    <h2>Testing with <em>real users</em></h2>
+    <p>Evaluated using the UEQ (User Experience Questionnaire) and the Microsoft Desirability Toolkit — capturing both measurable usability scores and the emotional language users reached for when describing the app.</p>
+    <div class="eval-grid">
+      <div>
+        <h3>UEQ Results</h3>
+        <p style="font-size:0.85rem;margin-bottom:1.2rem;">8 participants rated across pragmatic (usability) and hedonic (emotional) dimensions. Scale −3 to +3.</p>
+        <div class="ueq-chart">
+          <div class="ueq-row"><span class="ueq-label">Clarity</span><div class="ueq-bar-wrap"><div class="ueq-bar" style="width:88%"></div></div><span class="ueq-val">+2.1</span></div>
+          <div class="ueq-row"><span class="ueq-label">Efficiency</span><div class="ueq-bar-wrap"><div class="ueq-bar" style="width:82%"></div></div><span class="ueq-val">+2.0</span></div>
+          <div class="ueq-row"><span class="ueq-label">Navigation</span><div class="ueq-bar-wrap"><div class="ueq-bar" style="width:90%"></div></div><span class="ueq-val">+2.2</span></div>
+          <div class="ueq-row"><span class="ueq-label">Inventiveness</span><div class="ueq-bar-wrap"><div class="ueq-bar" style="width:85%"></div></div><span class="ueq-val">+2.1</span></div>
+          <div class="ueq-row"><span class="ueq-label">Visual Appeal</span><div class="ueq-bar-wrap"><div class="ueq-bar" style="width:92%"></div></div><span class="ueq-val">+2.3</span></div>
+          <div class="ueq-row"><span class="ueq-label">Excitement</span><div class="ueq-bar-wrap"><div class="ueq-bar" style="width:80%"></div></div><span class="ueq-val">+1.9</span></div>
+        </div>
+        <h3 style="margin-top:1.8rem;margin-bottom:0.8rem;">How users described the app</h3>
+        <div class="word-cloud">
+          <span class="wc-word xl">Inviting</span><span class="wc-word lg">Seamless</span><span class="wc-word xl">Welcoming</span>
+          <span class="wc-word md">Vibrant</span><span class="wc-word lg">Exciting</span><span class="wc-word sm">Modern</span>
+          <span class="wc-word md">Friendly</span><span class="wc-word sm">Inventive</span><span class="wc-word lg">Interesting</span>
+          <span class="wc-word sm">Clear</span><span class="wc-word md">Easy to use</span><span class="wc-word sm">Relaxed</span>
+        </div>
+      </div>
+      <div>
+        <h3>What Users Said</h3>
+        <div class="quotes-block">
+          <div class="quote-card"><p>"Very easy to understand and navigate. I like the simple yet fun layout."</p><span class="quote-user">— User 1, liked about the app</span></div>
+          <div class="quote-card"><p>"The design is very warm and vibrant. I like how different yet concise the icons and text are."</p><span class="quote-user">— User 2, liked about the app</span></div>
+          <div class="quote-card"><p>"I love the concept — the design perfectly aligns with the goals of the app."</p><span class="quote-user">— User 3, liked about the app</span></div>
+          <div class="quote-card neg"><p>"Skills should be at the top of the profile card to emphasise the app's purpose."</p><span class="quote-user">— User 1, areas for improvement</span></div>
+          <div class="quote-card neg"><p>"Remove the 'Use LinkedIn' option — why would the app encourage use of a competitor?"</p><span class="quote-user">— User 2, areas for improvement</span></div>
+          <div class="quote-card neg"><p>"Reduce the number of icons to avoid confusion."</p><span class="quote-user">— User 3, areas for improvement</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUTCOMES -->
+<section id="outcomes" style="background:var(--cream);">
+  <div class="container reveal">
+    <p class="section-eyebrow">Outcomes &amp; Learnings</p>
+    <h2>What this project <em>demonstrated</em></h2>
+    <div class="outcomes-grid">
+      <div class="outcome-card"><div class="outcome-icon">🎯</div><h3>UX Goals Met</h3><p>Evaluation confirmed the app is usable, visually appealing, and emotionally engaging — all core objectives achieved.</p></div>
+      <div class="outcome-card"><div class="outcome-icon">🔄</div><h3>Iterative Thinking</h3><p>Three design iterations shaped by real user feedback — demonstrating the value of testing early and often.</p></div>
+      <div class="outcome-card"><div class="outcome-icon">📋</div><h3>Structured Process</h3><p>Applied a full systems lifecycle — requirements, constraints, prototyping, evaluation — not just visual design.</p></div>
+      <div class="outcome-card"><div class="outcome-icon">👥</div><h3>User-Centred</h3><p>Every decision — from colour palette to navigation — validated against real user needs through testing.</p></div>
+      <div class="outcome-card"><div class="outcome-icon">🚀</div><h3>Future Improvements</h3><p>Clearer profile cards, more skill-sharing features, reduced icon count, and richer interactive content.</p></div>
+      <div class="outcome-card"><div class="outcome-icon">✨</div><h3>Key Insight</h3><p>Warmth and approachability in UI design significantly impacts emotional response and user trust.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h2>Christie Barango-Tariah</h2>
+  <p>UX Designer · The Handshake Case Study</p>
+  <div class="footer-links">
+    <a href="https://www.figma.com/proto/j5yPi9dTSIIG2eO1L10uXd/The-Handshake?node-id=13-5&p=f&t=Z50r4rnEuSOJwZJt-1&scaling=scale-down&content-scaling=fixed&page-id=2%3A110&starting-point-node-id=13%3A5" target="_blank" class="footer-link">View Figma Prototype →</a>
+    <a href="#hero" class="footer-link">Back to top ↑</a>
+  </div>
+  <p class="footer-made">The Handshake · UX Design Case Study · Christie Barango-Tariah</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
